@@ -285,6 +285,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [COUNT](https://getcount.com): AI-powered accounting for small businesses.
 *   [CryptoCardHub](https://www.cryptocardhub.com/): Compare crypto cards based on your real spending to maximize rewards.
 *   [Eva Split](https://evasplit.com/): AI Receipt Splitting and Expense Tracking App.
+*   [Freelancer Ledger](https://naicongh.gumroad.com/l/freelancer-ledger): No-macro Excel tracker for freelance clients, projects, invoices and payments.
 *   [Global Guru Capital](https://www.globalgurucap.com/): Discover microcap stocks primed for explosive growth with proven QVM strategy.
 *   [Insider Trade Alerts](https://insidertradealerts.com/): Alerts users for SEC Form 4 Insider Trading Activity.
 *   [NAYA](https://naya.finance/): AI-powered platform automating financial reconciliation, compliance, and ledger management for fintechs.
