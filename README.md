@@ -189,6 +189,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [GenDesigns](https://gendesigns.ai/): AI Mobile App Design Generator.
 *   [Gixo Prism](https://gixo.ai/prism): AI Charts, Diagrams, And Infographics That Stay Data-Exact.
 *   [ImgUpscaler AI](https://imgupscaler.ai/): Enhance and upscale images or videos with sharper, detailed, high-quality visuals.
+*   [Kite](https://kite.new): Agent-first design tool where your team and AI agents (Claude, ChatGPT, Cursor, Codex via hosted MCP) edit the same canvas.
 *   [Kosmik](https://www.kosmik.app/): Visual research app that auto-tags, organizes, and finds related content.
 *   [Pawtrait](https://www.pawtrait.art/): Custom AI pet portraits in 30+ styles.
 *   [PimpMySnap](https://pimpmysnap.com): Transform screenshots with animations, custom backgrounds, highlights, frames, and text.
