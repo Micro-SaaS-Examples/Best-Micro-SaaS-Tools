@@ -128,6 +128,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 ### Career & HR
 
 *   [Best PM Jobs](https://www.bestpmjobs.com/): Early access to verified PM roles at top tech companies.
+*   [BlueGeko Compensation Index](https://bluegeko.com/): AI & Principal Engineering Search + P50–P90 Pay Index.
 *   [Cactro](https://cactro.com/): Free coding test platform connecting tier-3 college developers with job interviews.
 *   [Calibration Framework](https://calibrationframework.com/): HR orchestration for managers to calibrate feedback.
 *   [Fantastic Portfolios](https://fantasticportfolios.com/): An AI-powered portfolio website builder within 30 seconds.
