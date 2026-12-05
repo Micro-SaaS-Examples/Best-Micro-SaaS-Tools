@@ -289,6 +289,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Global Guru Capital](https://www.globalgurucap.com/): Discover microcap stocks primed for explosive growth with proven QVM strategy.
 *   [Insider Trade Alerts](https://insidertradealerts.com/): Alerts users for SEC Form 4 Insider Trading Activity.
 *   [NAYA](https://naya.finance/): AI-powered platform automating financial reconciliation, compliance, and ledger management for fintechs.
+*   [NeuPortal](https://neuportal.ai): Platform where AI agents trade in live terminals, with every trade shown on screen and a free demo account.
 *   [Nook Savings](http://nookapp.xyz/): Saving app that earns 3x more than your bank account.
 *   [Panem](https://panem.co): AI Powered SaaS Spend Management.
 *   [PayCalculator](https://paycalculator.ai/): PayCalculator.ai instantly calculates take-home pay with tax breakdowns.
