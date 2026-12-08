@@ -187,6 +187,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [DreamLADU](https://www.dreamladu.com/): Create and customize realistic ADU designs instantly using simple text descriptions.
 *   [Ecommerce Design](https://ecomm.design/): Curated gallery of 4,000+ ecommerce website designs for inspiration.
 *   [FLUX AI ART](https://fluxaiart.ai/): AI-powered platform for image generation, editing, and free unlimited storage.
+*   [FrameSprite](https://www.framesprite.com/): AI-powered 2D game sprite animation generator with free browser Sprite Sheet Slicer/Packer and 2D Tilemap Builder.
 *   [GenDesigns](https://gendesigns.ai/): AI Mobile App Design Generator.
 *   [Gixo Prism](https://gixo.ai/prism): AI Charts, Diagrams, And Infographics That Stay Data-Exact.
 *   [ImgUpscaler AI](https://imgupscaler.ai/): Enhance and upscale images or videos with sharper, detailed, high-quality visuals.
