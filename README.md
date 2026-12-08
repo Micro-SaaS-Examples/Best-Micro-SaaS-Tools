@@ -237,6 +237,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Recurse ML](https://recurse.ml): Find bugs in AI Generated Code.
 *   [Rysa AI](https://www.rysa.ai): AI GTM Automation Agent
 *   [ScreenshotBuddy](https://screenshotbuddy.io/): API for generating screenshots and PDFs from URLs.
+*   [secuveri](https://secuveri.com): Identity and age verification API with ID and NFC chip checks, liveness selfie, sanctions/PEP screening and signed webhooks; free sandbox.
 *   [seenode](https://seenode.com): Developer cloud for full-stack apps
 *   [Solana Tracker](https://www.solanatracker.io): Solana Tracker is the best way to buy and track all Solana tokens.
 *   [SpeedUp AI](https://speed-up.ai/): End-to-End AI Circuit Schematic Design.
