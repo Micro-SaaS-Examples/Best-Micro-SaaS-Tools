@@ -70,6 +70,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Make It Quick](https://makeitquick.ai/): Create professional videos from text without complex editing.
 *   [OctoStream](https://www.octostream.com/): IP Camera Streaming Service.
 *   [Outlier Kit](https://outlierkit.com/): Find profitable YouTube niches and keywords with low competition, high revenue.
+*   [Plainsay](https://plainsay.app): Open-source native macOS menu bar dictation app running on-device WhisperKit and Parakeet TDT v3, with optional BYOK or Cloud text polishing.
 *   [PodcastAdBlock](https://podcastadblock.app/): Remove ads from any podcast feed with AI.
 *   [Podcast Clip Maker](https://recast.studio/tools/podcast-clip-maker): Automatically generate podcast clips from long-form video and audio.
 *   [Podcast Maker](https://podcastmaker.ai): Transform written content into AI-generated audio.
