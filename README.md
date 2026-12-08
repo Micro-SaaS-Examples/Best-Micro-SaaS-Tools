@@ -287,6 +287,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [CryptoCardHub](https://www.cryptocardhub.com/): Compare crypto cards based on your real spending to maximize rewards.
 *   [Eva Split](https://evasplit.com/): AI Receipt Splitting and Expense Tracking App.
 *   [Global Guru Capital](https://www.globalgurucap.com/): Discover microcap stocks primed for explosive growth with proven QVM strategy.
+*   [IMBA Wallet](https://imbawallet.com/): Crypto-funded virtual Visa & Mastercard cards (Apple Pay/Google Pay), travel eSIMs for 150+ countries, 20,000+ digital gift cards, and B2B Ed25519 Agent API/MCP.
 *   [Insider Trade Alerts](https://insidertradealerts.com/): Alerts users for SEC Form 4 Insider Trading Activity.
 *   [NAYA](https://naya.finance/): AI-powered platform automating financial reconciliation, compliance, and ledger management for fintechs.
 *   [Nook Savings](http://nookapp.xyz/): Saving app that earns 3x more than your bank account.
