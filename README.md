@@ -217,6 +217,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [FramerBite](https://framerbite.com/): FramerBite offers 100+ free & premium Framer templates.
 *   [Frontend AI](https://www.webcrumbs.org/frontend-ai): Your UI generated from prompts or images.
 *   [Hexabot](https://hexabot.ai): Open-Source AI Chatbot Builder.
+*   [Kliv](https://kliv.dev/): AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in.
 *   [Lucebox](https://www.lucebox.com/): The computer for local AI.
 *   [Magic Potion](https://www.magicpotion.app/): Visual drag-and-drop tool for building and testing AI prompts easily.
 *   [Miruni](https://www.miruni.io): Streamlines website feedback and tasks for developers and agencies via live collaboration.
