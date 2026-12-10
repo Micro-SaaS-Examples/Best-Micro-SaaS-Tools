@@ -79,6 +79,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Transgate](https://transgate.ai/): Quick, accurate speech-to-text tool that works in 50+ languages.
 *   [TranslateSRT.online](https://translatesrt.online/): Translate .SRT subtitles with ChatGPT.
 *   [VideoFaceSwap](https://videofaceswap.io/): Simple tool to swap faces in videos and pictures.
+*   [Vidmoat](https://www.vidmoat.com): Hosted AI video editor: describe the edit in chat, review it on a real timeline and render MP4. Browser, Telegram and MCP.
 *   [Vimego](https://www.vimego.io/): Download and edit Vimeo videos for offline use and learning.
 *   [VocalReplica](http://vocalreplica.com/): Remove Vocals and Isolate Instrumentals from Your Favorite Tracks.
 
