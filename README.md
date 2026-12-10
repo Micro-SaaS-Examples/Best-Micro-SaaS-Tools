@@ -421,6 +421,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Chrome Reader Mode](https://chromewebstore.google.com/detail/chrome-reader-mode/opfflfgjinednmneaiplkponjphblmmc?hl=en): Remove ads from web pages for clean, easy reading.
 *   [Coin Newsify](https://www.coinewsify.ai): AI powered crypto news platform for quick and smart trading decisions.
 *   [Digital Notes](https://digitalnotes.com): Offline-ready notes sync automatically, link ideas, and ensure seamless organization.
+* [Due Date Reminders for Google Sheets](https://addons.greatwork.company/sheets-date-reminders): Due Date Reminders emails people before the dates in your Google Sheet, on the day, and when a row is overdue. Each notice goes out once.
 *   [Endura](https://www.endura.digital/): Digital Estate Manager.
 *   [FixRAgent](https://fixragent.com/): AI visual triage for property managers. Stop blind service calls.
 *   [Gixo Lumen](https://gixo.ai/lumen): AI Presentation Maker That Builds Editable, Reviewable Decks.
