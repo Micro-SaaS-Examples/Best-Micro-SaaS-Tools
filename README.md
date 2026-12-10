@@ -385,6 +385,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [onmediamarket](https://www.onmediamarket.com/): Marketplace platform to connect clients with marketers and creators.
 *   [PersonaForce](https://personaforce.ai): AI marketing assistant that creates buyer personas instantly.
 *   [Persuva](http://persuva.ai/): Persuva is the AI-driven platform to create persuasive, high-converting ad copy at scale.
+*   [Pipeyield](https://pipeyield.com/?utm_source=directory&utm_content=micro-saas-examples): Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
 *   [Podify.io](https://podify.io): Leverage AI and community to grow on LinkedIn.
 *   [Pykaso.ai](https://www.pykaso.ai/): Create realistic AI influencers and monetize content through advanced generation tools.
 *   [ReelProof](https://reelproof.io): AI collects testimonials, creates shareable video reels, and boosts conversions.
