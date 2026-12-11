@@ -244,6 +244,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [staarter.dev](https://staarter.dev): Next.js SaaS Boilerplate.
 *   [StarOps](https://ingenimax.ai/): Deploy models and manage cloud infrastructure without dedicated DevOps teams.
 *   [Staclo Host](https://staclo.host): Host static sites with secure SSL, custom domains, and instant updates.
+*   [Super Agent](https://super-agent.team/): One always-on agent that runs Claude Code or Codex workers across all your computers.
 *   [SvelteLaunch](https://sveltelaunch.io): Svelte 5 Boilerplate for building AI apps quickly.
 *   [Swapcode AI](https://swapcode.ai/): AI tools for faster coding: convert, generate, debug, and optimize effortlessly.
 *   [Trackee](https://www.trackee.dev/): SEO & AI visibility, in one API.
