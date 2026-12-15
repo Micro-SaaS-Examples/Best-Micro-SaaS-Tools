@@ -428,6 +428,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Gmail Templates](https://chromewebstore.google.com/detail/gmail-templates/kaeijgdoncmgjmfdnhaokghffemedkgh): Text Expander Chrome
 *   [GPT Reader](https://gpt-reader.com/): AI-powered tool that turns text into realistic speech for effortless listening.
 *   [GuideToDocs](https://guidetodocs.com/): Step by step instructions creation tool.
+* [Hourplot for Google Sheets](https://addons.greatwork.company/sheets-calendar-hours): Turn Google Calendar into an hours report in Sheets: hours by client, hourly rates and totals ready to invoice. Free trial of 10 reports, then $59/year.
 *   [Inbox2Action](https://inbox2action.com): Turn Emails into Tasks in Seconds.
 *   [Inbox Zapper](https://www.inboxzapper.com/): Your Digital Bouncer for Email Clutter.
 *   [Kenteken Gids](https://www.kentekengids.nl): Dutch Car License Plate Checker.
