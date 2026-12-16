@@ -360,6 +360,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [CrawlRaven](https://www.crawlraven.com/): Professional SEO audits with 200+ checks and prioritized fixes.
 *   [dnAI](https://humandnai.com/): Brand-first AI marketing platform.
 *   [Dotdat.AI](https://dotdat.ai/): All-in-one AI marketing platform. Rank, publish, and get cited.
+*   [FairValid](https://fairvalid.com/): Verify supplied email lists and find verified work emails, with an account and 300 monthly free credits shared with FairMatch before paid additional use.
 *   [Find Me Creators](https://www.findmecreators.com/database): The most powerful and affordable TikTok micro-influencer database.
 *   [Flowcart](https://flowcart.ai/): Flowcart helps B2C brands acquire, convert, retain customers on WhatsApp.
 *   [FundedIQ](https://fundediq.co/): Database of freshly funded startups that are ready to hire agencies
