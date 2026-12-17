@@ -42,6 +42,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [LocalChat.app](https://www.localchat.app/): Local-first MacOS AI application - 100% Private, Works Fully Offline.
 *   [Marblism](https://marblism.com/): AI team that automates content, sales, inbox, and scheduling tasks.
 *   [Nudge AI](https://getnudgeai.com/): AI-powered tool that streamlines clinical notes, billing, and documentation workflows.
+*   [Orkas](https://orkas.ai/?source=gh_bestmicrosaas): Local-first desktop AI workspace that coordinates specialist agents to produce reports and editable presentations from project files.
 *   [Palm](https://www.getpalm.com/): Simplifies small business management with automated filings and secure data storage.
 *   [Patronum](https://www.patronum.io): Streamline Google Workspace management with automated compliance, governance, and collaboration tools.
 *   [Poison Pill](https://poisonpill.ai): Invisible protection against AI training.
