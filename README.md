@@ -252,6 +252,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Type Think AI](https://typethink.ai/): Your Gateway to AI Models & Tools.
 *   [Work Type Focus](https://worktypefocus.com/): Classify and visualize Jira work to stay focused and foster innovation.
 *   [Xora](https://xora.sh/): Cloud FFmpeg API for media jobs.
+*   [Zumpo](https://zumpo.io/): Schedule social posts and receive delivery updates through a single API.
 *   [Zuzia.app](https://zuzia.app/): Monitor Linux servers, automate tasks, and get alerts — no SSH needed.
 
 ### Education
