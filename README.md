@@ -210,6 +210,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [CaptureKit](https://www.capturekit.dev/): Powerful API for automating web content extraction and screenshot capture.
 *   [ChatterBox](https://chatter-box.io/): Connect your software to Zoom, Meet, and Teams through one API.
 *   [Coco Alemana](https://www.cocoalemana.com/): Visual platform to explore, clean, and analyze large datasets with SQL support.
+*   [Cotton](https://www.heycotton.app/for/indie-hackers): AI assistant for indie hackers: Cotton tests every deploy in your browser, collects what users ask on Reddit, tracks rivals' pricing and walks your launch list.
 *   [Context Data](https://contextdata.ai/): Data Processing & ETL infrastructure for Generative AI applications.
 *   [Domainee](https://domainee.dev/): Custom Domains & Domain Purchasing API for SaaS.
 *   [Dynamiq](https://www.getdynamiq.ai/): The Operating Platform for GenAI Applications.
