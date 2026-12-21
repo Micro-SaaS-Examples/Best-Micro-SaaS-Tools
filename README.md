@@ -432,6 +432,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Inbox2Action](https://inbox2action.com): Turn Emails into Tasks in Seconds.
 *   [Inbox Zapper](https://www.inboxzapper.com/): Your Digital Bouncer for Email Clutter.
 *   [Kenteken Gids](https://www.kentekengids.nl): Dutch Car License Plate Checker.
+* [Kioskwell for HighLevel](https://hl.greatwork.company/directory/): Run a local business directory from your CRM: listings, claims, featured spots you sell, and every customer request in your pipeline.
 *   [Loggd](https://loggd.life/): Habit tracker and planner that helps you actually stick with it.
 *   [Mail Genie](https://mailgenie.io/): Clean your inbox by unsubscribing from newsletters and marketing emails.
 *   [Me Bot](https://www.me.bot/): Turn your ideas into an AI life coach.
