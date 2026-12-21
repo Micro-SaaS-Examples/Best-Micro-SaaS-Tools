@@ -141,7 +141,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Resume Ink](https://resume.ink): Tailor you resume automatically for each job you apply for.
 *   [ResumeDive](https://resumedive.com): A resume boosting service using AI.
 *   [TechTeamFinder](https://techteamfinder.com/): Connect with top-tier tech teams for seamless project execution and growth.
-*   [TrabahoFit](https://www.trabahofit.com/): Free career quiz and job matching for Filipino job seekers.
+*   [TrabahoFit](https://www.trabahofit.com/): Free career quiz and job matching for call center and VA jobs in the Philippines.
 *   [Warehouse Worker Network](https://warehouseworkernetwork.com/): Glassdoor for Warehouses.
 *   [Weaver Partners](https://weaverpartners.com/): Expertly connecting talent and employers in benefits and HR fields.
 
