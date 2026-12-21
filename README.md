@@ -348,6 +348,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [AI Roadmap Generator](https://venngage.com/ai-tools/roadmap-generator): AI Roadmap Generator creates a visual, step-by-step roadmap instantly.
 *   [Appark](https://appark.ai/en): Free app market analytics for growth and competition insights.
 *   [AppStore Tracker](https://appstoretracker.com/): An open AppStore Explorer.
+*   [B2B Influencers](https://b2binfluencer.marketing/): Find B2B newsletters, podcasts and creators by topic and check past sponsor mentions.
 *   [Barra](https://www.barra.ai/): Website Toolbar Built to Improve Conversion rate by simplifying UX.
 *   [Bazzly](https://www.bazzly.ai/): Get Customers From Reddit on Autopilot.
 *   [BigSpy](https://bigspy.com): Discover winning ad strategies by analyzing 1B+ ads across 9 social platforms.
