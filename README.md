@@ -421,6 +421,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [BorderSense](https://bordersense.xyz/): Precision visa tracker and passport diary.
 *   [Chrome Reader Mode](https://chromewebstore.google.com/detail/chrome-reader-mode/opfflfgjinednmneaiplkponjphblmmc?hl=en): Remove ads from web pages for clean, easy reading.
 *   [Coin Newsify](https://www.coinewsify.ai): AI powered crypto news platform for quick and smart trading decisions.
+* [Compilewell for Google Docs](https://addons.greatwork.company/docs-merge): A Google Docs add-on that merges many Docs into one Doc, keeps them looking like themselves, and rebuilds the result when the sources change.
 *   [Digital Notes](https://digitalnotes.com): Offline-ready notes sync automatically, link ideas, and ensure seamless organization.
 *   [Endura](https://www.endura.digital/): Digital Estate Manager.
 *   [FixRAgent](https://fixragent.com/): AI visual triage for property managers. Stop blind service calls.
