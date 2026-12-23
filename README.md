@@ -154,6 +154,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Owlbot](https://www.owlbot.ai/): AI Support Agent.
 *   [Rosie](https://heyrosie.com/): AI Phone Answering Service.
 *   [Swiftsell AI](https://swiftsellai.com/): Voice and WhatsApp AI Agents for Services Businesses.
+*   [VeraDial](https://veradial.com/ai-answering-service): AI receptionist for small businesses in the US and Canada that answers calls, takes messages and sends summaries.
 *   [Vidocu](https://vidocu.ai/): Turn screen recordings into professional videos and documentation.
 *   [VirtualReception.AI](https://virtualreception.ai/): Your AI Answering Service. Never Miss a Call.
 
