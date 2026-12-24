@@ -105,6 +105,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Label Wizard](https://www.leftfootsoftware.com/products/label-wizard/): Design and print GS1 barcode/ QR code labels for Shopify products.
 *   [Locus](https://locus.sh/): AI-powered logistics platform for last-mile delivery & dispatch.
 *   [MagicTask](https://magictask.io/): Turn tasks into a fun game with points, rewards, and leaderboards.
+*   [MetaViewer AP Automation](https://metaviewer.com/ap-automation): Eliminate manual AP work. Integrates seamlessly with Business Central.
 *   [MyndField](https://myndfield.ai/): World's First Decision Engine.
 *   [Packgine](https://packgine.ai/): Instant packaging analysis and environmental compliance reports.
 *   [Plotzy](https://plotzy.ai): AI Co-Pilot For The Commercial Real Estate Industry.
