@@ -108,6 +108,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [MetaViewer AP Automation](https://metaviewer.com/ap-automation): Eliminate manual AP work. Integrates seamlessly with Business Central.
 *   [MyndField](https://myndfield.ai/): World's First Decision Engine.
 *   [Packgine](https://packgine.ai/): Instant packaging analysis and environmental compliance reports.
+*   [Plandalf](https://plandalf.com/): Branded checkout for your own website, with order bumps, upsells and payment plans.
 *   [Plotzy](https://plotzy.ai): AI Co-Pilot For The Commercial Real Estate Industry.
 *   [ProxDeal](https://proxdeal.com): AI tool simplifies M&A research, target identification, and personalized outreach.
 *   [Pulsed](https://www.pulsed.me/): Free interactive platform for creating live polls with real-time feedback.
