@@ -59,6 +59,9 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 
 *   [Aeon](https://project-aeon.com/): AI-powered platform that simplifies video creation with text-to-video and automation tools.
 *   [Awesome Video Editor](https://awesomevideoeditor.com/): Simple tool for adding video subtitles quickly.
+*   [MakeAIVideo](https://makeaivideo.ai): Browser-based AI video generator for creating short-form marketing and social videos.
+*   [PostEverywhere](https://posteverywhere.ai): Cross-platform social media scheduling and AI content publishing tool.
+*   [CRM for Agents](https://crmforagents.ai): Lightweight AI-assisted CRM for managing leads, pipelines, and follow-ups.
 *   [ContentStudio AI](https://contentstudioai.com): Transform Your Ideas into Automated Videos with AI.
 *   [Earth.fm app](https://earth.fm/app/): The nature soundscapes streaming platform.
 *   [EchoWave](https://echowave.io): Online video editor.
