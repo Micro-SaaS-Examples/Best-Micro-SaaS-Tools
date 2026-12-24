@@ -312,6 +312,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [ARIA - AI Parenting Support](https://aria-ai.augmentedstartups.com/): AI-powered assistant offering personalized, expert parenting support for every family.
 *   [BULK](https://www.bulkapp.io): Streamline and simplify your coaching business.
 *   [Breathworx](https://breathworx.com): Breathwork for stress relief, decision clarity, & happier mood.
+*   [CalShutter](https://taoapex.com/en/products/calshutter/): Photo-based iPhone AI calorie counter that estimates calories and macros from meal photos.
 *   [ChatSweetie](https://chatsweetie.ai/): Free AI girlfriend app.
 *   [ChefPandas](https://www.chefpandas.com/): AI tool for creating personalized meal plans and tailored recipes.
 *   [DreamjourneyAI](https://dreamjourneyai.com): Explore fantasies with AI roleplay, character chats, and RPGs.
