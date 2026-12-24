@@ -463,6 +463,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Voibe](https://www.getvoibe.com): Fast, private, on device AI voice dictation app for Mac.
 *   [WADesk](https://wadesk.io/en): WhatsApp business management tool.
 *   [Word Cloud Generator](https://chromewebstore.google.com/detail/word-cloud-generator/ohdkpdnmamkdpmbcenpohkjhkmhnnfkf): Create word clouds from text.
+* [Wordgust for Google Docs](https://addons.greatwork.company/word-cloud): Make word clouds from a whole Doc, one tab or selected text. Keep phrases together, pick colors, export PNG or SVG. 14-day free trial, then $2.99/month.
 *   [Worklytics](https://www.worklytics.co/): Analytics on AI and Productivity.
 *   [X-doc AI](https://x-doc.ai/): The most accurate AI translator.
 *   [Your Next Domain](https://yournextdomain.com): Find valuable domain names across millions of auctions.
