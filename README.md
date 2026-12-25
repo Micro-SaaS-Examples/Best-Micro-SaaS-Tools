@@ -466,7 +466,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Worklytics](https://www.worklytics.co/): Analytics on AI and Productivity.
 *   [X-doc AI](https://x-doc.ai/): The most accurate AI translator.
 *   [Your Next Domain](https://yournextdomain.com): Find valuable domain names across millions of auctions.
-*   [Zetrenoid](https://zetrenoid.com/): Free browser-based tools for data files — clean, merge and split CSV, remove duplicate rows and split sheets in Excel, convert Excel/JSONL/Parquet to CSV or SQL, view Parquet and SQLite, and diff .env files. No signup; each tool states whether it runs in-browser or on the server.
+*   [Zetrenoid](https://zetrenoid.com/): Free browser-based tools for data files - clean, merge and split CSV, remove duplicate rows and split sheets in Excel, convert Excel/JSONL/Parquet to CSV or SQL, view Parquet and SQLite, and diff .env files. No signup; each tool states whether it runs in-browser or on the server.
 
 ### Social
 
