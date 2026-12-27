@@ -408,6 +408,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Truelist](https://truelist.io/): Unlimited email validation for better marketing performance.
 *   [Vesta](https://www.vesta-app.com/): Transform your content into multiple platform-specific formats.
 *   [Wave Instagram Outreach](https://www.usewave.co/): Automate Instagram DMs to find prospects and generate leads effortlessly.
+*   [Sofia](https://www.sofia-post.com/en): Draft captions from photos in WhatsApp and schedule approved social posts.
 *   [XHSPlus](https://xhsplus.io): Efficiently create and optimize Xiaohongshu notes with AI tools.
 *   [markero](https://markero.com/): marketing made easy!.
 
