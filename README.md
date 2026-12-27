@@ -290,6 +290,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Eva Split](https://evasplit.com/): AI Receipt Splitting and Expense Tracking App.
 *   [Global Guru Capital](https://www.globalgurucap.com/): Discover microcap stocks primed for explosive growth with proven QVM strategy.
 *   [Insider Trade Alerts](https://insidertradealerts.com/): Alerts users for SEC Form 4 Insider Trading Activity.
+* [Lemon Squeezy Migration Risk Checker](https://checker.jingdeng.dpdns.org): Free 7-question checker that scores your Lemon Squeezy migration risk before the 2027 shutdown.
 *   [NAYA](https://naya.finance/): AI-powered platform automating financial reconciliation, compliance, and ledger management for fintechs.
 *   [Nook Savings](http://nookapp.xyz/): Saving app that earns 3x more than your bank account.
 *   [Panem](https://panem.co): AI Powered SaaS Spend Management.
