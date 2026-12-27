@@ -510,4 +510,3 @@ Contributions are welcome! If you would like to add a tool or suggest a change, 
 2.  Add or edit the tool in the most relevant category. Please keep the lists in alphabetical order.
 3.  Use the following format: `* [Product Name](Product Link): Short description.`
 4.  Create a **Pull Request** with a clear description of your changes.
-* [Lemon Squeezy Migration Risk Checker](https://checker.jingdeng.dpdns.org): Free 7-question checker that scores your Lemon 
