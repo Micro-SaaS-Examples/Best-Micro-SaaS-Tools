@@ -295,6 +295,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Panem](https://panem.co): AI Powered SaaS Spend Management.
 *   [PayCalculator](https://paycalculator.ai/): PayCalculator.ai instantly calculates take-home pay with tax breakdowns.
 *   [Property Forecast](https://propertyforecast.co/): Data analytics for real estate investors.
+*   [QuickSinq](https://quicksinq.com/): Review supported PayPal Business sales and fees before posting them separately to Wave Accounting.
 *   [Receipt Faker](https://receiptfaker.com/): Make receipts fast with easy templates you can edit and download.
 *   [Salary Calculator](https://salary-calculator.ai/): Salary-Calculator.ai helps you compare net salaries worldwide instantly.
 *   [SMSF Buddy](https://smsfbuddy.com/): The private SMSF tracker for Australian trustees.
@@ -308,6 +309,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 
 ### Health & Lifestyle
 
+*   [AI Health Export](https://www.aihealthexport.com/): Export selected Apple Health data to CSV on iPhone and iPad, with optional chat for supported health data.
 *   [Amino: Supplement Scanner](https://aminohealth.app/): AI-powered supplement scanner and tracker for clean, safe choices.
 *   [ARIA - AI Parenting Support](https://aria-ai.augmentedstartups.com/): AI-powered assistant offering personalized, expert parenting support for every family.
 *   [BULK](https://www.bulkapp.io): Streamline and simplify your coaching business.
@@ -453,6 +455,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Smmry](https://smmry.com/): AI tool makes short summaries from long texts easily.
 *   [Summara](https://summara.io/): AI-powered Chrome extension delivering instant YouTube video summaries and transcripts.
 *   [Supercamp](https://supercamp.ai/): AI workspace for business
+*   [Take Dictation](https://takedictation.com/): Dictate English at the cursor in Mac apps with on-device speech recognition and rule-based text cleanup.
 *   [TeamBrain](https://teambrain.co/): Shared workspace for AI teams
 *   [Text Zen - Text Expander](https://www.textzen.app/): Save time with web Text Expander shortcuts and power auto text snippets.
 *   [Timesheet AI-OCR](https://www.timesheet-ocr.com/): OCR built for paper attendance forms
@@ -476,6 +479,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [IGExporter](https://igexporter.net): Export Instagram follower data easily with no login and gain insights for better engagement.
 *   [Mooji](https://www.moojiapp.com): Simple Apple Watch status sharing that keeps close friends connected.
 *   [Move](https://m0ve.app): Events, calendars & groups into one simple platform.
+*   [Overdrive Lab Agent](https://overdrivelab.com/agents): Draft, review, and schedule posts for connected social accounts from a compatible AI app.
 *   [PostPuma](https://postpuma.com): Social media management with AI-driven tools and automation.
 *   [SNSTracker](https://snstracker.com/): Track and analyze social media performance across multiple platforms in real time.
 *   [Storyy](https://storyy.co/): Social media content team blending AI and creatives for consistent brand growth.
