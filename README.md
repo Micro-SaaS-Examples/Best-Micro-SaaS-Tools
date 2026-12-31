@@ -287,6 +287,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [BondSmartly](https://www.bondsmartly.com/): Simplify bond investing with real-time data, analysis, and powerful tools.
 *   [COUNT](https://getcount.com): AI-powered accounting for small businesses.
 *   [CryptoCardHub](https://www.cryptocardhub.com/): Compare crypto cards based on your real spending to maximize rewards.
+*   [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/): Free calculator for Etsy sellers showing fees, profit, margin and break-even price per sale, no sign-up.
 *   [Eva Split](https://evasplit.com/): AI Receipt Splitting and Expense Tracking App.
 *   [Global Guru Capital](https://www.globalgurucap.com/): Discover microcap stocks primed for explosive growth with proven QVM strategy.
 *   [Insider Trade Alerts](https://insidertradealerts.com/): Alerts users for SEC Form 4 Insider Trading Activity.
