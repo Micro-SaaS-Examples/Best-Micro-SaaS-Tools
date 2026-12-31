@@ -454,6 +454,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Smmry](https://smmry.com/): AI tool makes short summaries from long texts easily.
 *   [Summara](https://summara.io/): AI-powered Chrome extension delivering instant YouTube video summaries and transcripts.
 *   [Supercamp](https://supercamp.ai/): AI workspace for business
+* [Tabmeld for Google Sheets](https://addons.greatwork.company/sheets-combine-compare): A Google Sheets add-on that combines tabs and files, compares two tables for new, removed and changed rows, and merges by key. It previews first.
 *   [TeamBrain](https://teambrain.co/): Shared workspace for AI teams
 *   [Text Zen - Text Expander](https://www.textzen.app/): Save time with web Text Expander shortcuts and power auto text snippets.
 *   [Timesheet AI-OCR](https://www.timesheet-ocr.com/): OCR built for paper attendance forms
