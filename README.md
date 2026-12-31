@@ -315,6 +315,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [ChatSweetie](https://chatsweetie.ai/): Free AI girlfriend app.
 *   [ChefPandas](https://www.chefpandas.com/): AI tool for creating personalized meal plans and tailored recipes.
 *   [DreamjourneyAI](https://dreamjourneyai.com): Explore fantasies with AI roleplay, character chats, and RPGs.
+*   [Eat the Earth Guide](https://www.eattheearthguide.fyi/): Independent bilingual companion for @jakey's Patch game, with a 15-utensil upgrade calculator and browser-local 20-flavor checklist.
 *   [FamilyPro](https://familypro.io): Enjoy premium subscriptions for lowest price with FamilyPro.
 *   [Flirt](https://flirtos.com/): Craft perfect dating app responses, build standout profiles, and spark meaningful connections.
 *   [mealideas](https://mealideas.ai/): AI-powered meal decisions that learn your taste.
