@@ -283,9 +283,11 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 ### Finance
 
 *   [AllMyBills](https://allmybills.co/): Platform helps connect fans with creators to fund their monthly bills.
+*   [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=best_micro_saas_20261229): Local-first Chrome extension & DATEV EXTF / Xero / QuickBooks / Lexoffice mapper CLI for auditing Amazon EU/UK VAT invoices, flagging OSS/missing VAT IDs, and bundling accountant-ready PDF ZIPs.
 *   [Bitzaro](https://www.bitzaro.com/): Comprehensive platform for secure crypto transactions and seamless fiat conversion.
 *   [BondSmartly](https://www.bondsmartly.com/): Simplify bond investing with real-time data, analysis, and powerful tools.
 *   [COUNT](https://getcount.com): AI-powered accounting for small businesses.
+*   [Coupang Tax & Settlement Reconciler](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=best_micro_saas_20261229): Local-first Chrome extension & Douzone SmartA / WEHAGO / HomeTax mapper CLI for deduplicating Coupang Wing settlements, reconciling Coupang Cash to 1 KRW, and preparing Korean VAT filing packs.
 *   [CryptoCardHub](https://www.cryptocardhub.com/): Compare crypto cards based on your real spending to maximize rewards.
 *   [Eva Split](https://evasplit.com/): AI Receipt Splitting and Expense Tracking App.
 *   [Global Guru Capital](https://www.globalgurucap.com/): Discover microcap stocks primed for explosive growth with proven QVM strategy.
