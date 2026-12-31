@@ -377,6 +377,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Keyla.AI](https://keyla.ai/): Create high performing, scalable ads with realistic AI avatars.
 *   [Kimblur](https://kimblur.com/): AI-powered presentation maker.
 *   [Learn Copywriting](https://learncopywriting.com/): Practice copywriting with AI.
+* [LinkedCamp](https://www.linkedcamp.com/mcp): LinkedIn and email outreach for lead generation agencies, with a remote MCP server for managing campaigns, leads, replies and reports.
 *   [Linkter](https://www.linkter.ai/): #1 AI Internal Linking Tool For SEO Superstars.
 *   [Lunroo](https://lunroo.com): Free AI Tools for Social Media Marketing.
 *   [Luthor](https://luthor.ai/): Grow organic traffic with programmatic SEO at scale.
