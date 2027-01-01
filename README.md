@@ -157,6 +157,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Swiftsell AI](https://swiftsellai.com/): Voice and WhatsApp AI Agents for Services Businesses.
 *   [Vidocu](https://vidocu.ai/): Turn screen recordings into professional videos and documentation.
 *   [VirtualReception.AI](https://virtualreception.ai/): Your AI Answering Service. Never Miss a Call.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier available).
 
 ### Design
 
