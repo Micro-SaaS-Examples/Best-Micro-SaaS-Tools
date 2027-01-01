@@ -462,6 +462,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Url Opener](https://chromewebstore.google.com/detail/url-opener/bebeelnjlafedkhklobpglpelcmidaee?hl=en): Open multiple websites at once with a single click.
 *   [VibeStack](https://www.vibestack.io/): Discover, organize, and share top digital tools for creative workflows.
 *   [Voibe](https://www.getvoibe.com): Fast, private, on device AI voice dictation app for Mac.
+*   [WA Folders](https://chromewebstore.google.com/detail/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20270101-micro-saas-tools): Chrome extension that adds folder tabs, color labels, local search, reminders and chat exports to WhatsApp Web.
 *   [WADesk](https://wadesk.io/en): WhatsApp business management tool.
 *   [Word Cloud Generator](https://chromewebstore.google.com/detail/word-cloud-generator/ohdkpdnmamkdpmbcenpohkjhkmhnnfkf): Create word clouds from text.
 *   [Worklytics](https://www.worklytics.co/): Analytics on AI and Productivity.
