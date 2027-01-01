@@ -262,6 +262,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [CasperPractice](https://casperpractice.org): AI-powered platform helps students prepare for Casper test at affordable price.
 *   [Certifast](https://certifast.co/intl/en-us): Make professional certificates in one click.
 *   [ClassX](https://classx.org/): AI-powered platform for personalized learning, homework help, and teacher tools.
+*   [DSH Explore](https://dshapp.ai/templates?lang=en): Practice AI-assisted prototyping with interactive examples and a short test for each prompt.
 *   [ExamGPT](https://excelas.ai/): AI Assessment Platform.
 *   [Exam Samurai](https://www.examsamur.ai/): AI Exam Generator.
 *   [Homeworkify](https://homeworkify.app/): AI tool providing instant homework solutions and personalized study assistance.
