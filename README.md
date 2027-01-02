@@ -64,6 +64,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [EchoWave](https://echowave.io): Online video editor.
 *   [FILMPAC](https://www.filmpac.com/): Premium stock footage and music for high-quality, authentic storytelling.
 *   [Forte AI](https://www.forte-ai.com/): The fastest way to automate audio workflows.
+*   [GenPlenty](https://genplenty.com/): Turn a product photo into a short video by describing a camera move.
 *   [Gleam Audio](https://gleamaudio.com/): On-device AI cleanup, enhance, editor for voice and audio.
 *   [HeyBop.ai](https://heybop.ai/): Turn your song into an AI music video, cut to the beat.
 *   [Inner Vision Pro](http://innervision.pro/): A free, surprisingly effective alternative to the Vision Pro.
