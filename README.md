@@ -107,6 +107,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [MagicTask](https://magictask.io/): Turn tasks into a fun game with points, rewards, and leaderboards.
 *   [MetaViewer AP Automation](https://metaviewer.com/ap-automation): Eliminate manual AP work. Integrates seamlessly with Business Central.
 *   [MyndField](https://myndfield.ai/): World's First Decision Engine.
+*   [obop](https://obop.dev/): Self-hosted CRM and invoicing software for small teams that sell by quotation.
 *   [Packgine](https://packgine.ai/): Instant packaging analysis and environmental compliance reports.
 *   [Plotzy](https://plotzy.ai): AI Co-Pilot For The Commercial Real Estate Industry.
 *   [ProxDeal](https://proxdeal.com): AI tool simplifies M&A research, target identification, and personalized outreach.
