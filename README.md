@@ -344,6 +344,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 ### Marketing
 
 *   [Ad Swipe File](https://adswipefile.com/): Free access to 22,423+ proven ads from Meta, TikTok, and more!
+*   [WhiteLabelSaaS](https://whitelabelsaas.io): Free directory comparing 90+ white-label SaaS platforms for agencies with wholesale margins, 5-point leak audits, and a reseller margin calculator.
 *   [Adligator](https://adligator.com): AI tool for analyzing and optimizing competitor ad strategies.
 *   [APAC Agencies](https://apacagencies.com): Discover the top creative and digital agencies in Asia Pacific.
 *   [AI One Pager Generator](https://venngage.com/ai-tools/one-pager-generator): AI-powered one-pager designs, fast and effortless.
