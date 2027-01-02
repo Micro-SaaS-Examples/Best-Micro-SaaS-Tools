@@ -451,6 +451,7 @@ A curated list of awesome tools for marketing, development, productivity, and mo
 *   [Retext](https://www.retext.io): Mac app that automatically fills in text to save typing time.
 *   [Reverse Image Search Tools](https://chromewebstore.google.com/detail/reverse-image-search-tool/hccicgceahocikgncfihpmkjamfpacpg): Search the web using any image.
 *   [Searchable ChatGPT](https://myextension.store/searchable-chatgpt/): Search GPT chats history.
+* [Shelfferry for Framer](https://addons.greatwork.company/framer-shopify): Shelfferry syncs your Shopify catalog into Framer CMS collections and adds a buy button, a cart and live prices that check out on Shopify.
 *   [Smmry](https://smmry.com/): AI tool makes short summaries from long texts easily.
 *   [Summara](https://summara.io/): AI-powered Chrome extension delivering instant YouTube video summaries and transcripts.
 *   [Supercamp](https://supercamp.ai/): AI workspace for business
